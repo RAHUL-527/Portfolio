@@ -1,79 +1,77 @@
+
 document.addEventListener("DOMContentLoaded", () => {
 
-    // ===== Typing Animation =====
+    // =========================
+    // TYPING ANIMATION
+    // =========================
+
     const texts = [
         "build modern web apps.",
         "solve real-world problems.",
-        "create scalable systems.",
+        "create scalable systems."
     ];
 
-    let count = 0;
-    let index = 0;
-    let currentText = "";
-    let letter = "";
+    const typingElement = document.querySelector("#typing");
 
-    function typeEffect() {
-        if (count === texts.length) {
-            count = 0;
+    if (typingElement) {
+        let count = 0;
+        let index = 0;
+
+        function typeEffect() {
+            const currentText = texts[count];
+
+            typingElement.textContent =
+                currentText.slice(0, ++index) + " |";
+
+            if (index === currentText.length) {
+                count = (count + 1) % texts.length;
+                index = 0;
+                setTimeout(typeEffect, 1500);
+            } else {
+                setTimeout(typeEffect, 80);
+            }
         }
 
-        currentText = texts[count];
-        letter = currentText.slice(0, ++index);
-
-        const typingElement = document.querySelector("#typing");
-        if(typingElement) {
-            // typingElement.textContent = letter;
-            typingElement.textContent = letter + " |";
-        }
-
-        if (letter.length === currentText.length) {
-            count++;
-            index = 0;
-            setTimeout(typeEffect, 1500);
-        } else {
-            setTimeout(typeEffect, 80);
-        }
+        typeEffect();
     }
 
-    typeEffect();
 
-    // ===== About Scroll Animation =====
-    const aboutText = document.querySelector('.about-text');
-    const aboutSkills = document.querySelector('.about-skills');
+    // =========================
+    // SCROLL REVEAL
+    // ABOUT + EXPERIENCE
+    // =========================
 
-    if(aboutText && aboutSkills) {
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    aboutText.style.opacity = "1";
-                    aboutText.style.transform = "translateY(0)";
+    const revealElements = document.querySelectorAll(
+        ".about-text, .about-skills, .timeline-content"
+    );
 
-                    aboutSkills.style.opacity = "1";
-                    aboutSkills.style.transform = "translateY(0)";
-                }
-            });
-        }, {
-            threshold: 0.2
+    if ("IntersectionObserver" in window) {
+
+        const observer = new IntersectionObserver(
+            (entries, observerInstance) => {
+
+                entries.forEach(entry => {
+
+                    if (entry.isIntersecting) {
+
+                        entry.target.classList.add("show");
+
+                        observerInstance.unobserve(entry.target);
+                    }
+
+                });
+
+            },
+            {
+                threshold: 0.1
+            }
+        );
+
+        revealElements.forEach(element => {
+            element.classList.add("reveal");
+            observer.observe(element);
         });
 
-        observer.observe(document.querySelector("#about"));
     }
 
-});
-
-// =============================
-// SCROLL REVEAL FOR TIMELINE
-// =============================
-const timelineContents = document.querySelectorAll('.timeline-content');
-
-const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-        if(entry.isIntersecting) {
-            entry.target.classList.add('show');
-        }
-    });
-}, { threshold: 0.2 });
-
-timelineContents.forEach(item => {
-    if(item) observer.observe(item);
 });
