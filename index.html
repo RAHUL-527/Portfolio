@@ -1,333 +1,788 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RAHUL R | Portfolio</title>
-    <link rel="icon" type="Image/jpeg" href="assets/icons/icon.png">
-    <!-- Link CSS -->
-    <link rel="stylesheet" href="css/style.css">
-    <!-- <link rel="stylesheet" href="css/animations.css">
-    <link rel="stylesheet" href="css/responsive.css"> -->
+    <meta name="theme-color" content="#0B1220">
+    <meta name="description" content="RAHUL R - Software Developer Portfolio">
+
+    <title>RAHUL R | Software Developer</title>
+
+    <link rel="icon" type="image/png" href="assets/icons/icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-    <!-- Navbar -->
+    <!-- NAVIGATION -->
     <header>
         <nav class="navbar">
-            <div class="logo">RAHUL R</div>
-            <ul class="nav-links">
+
+            <a href="#home" class="logo">RAHUL<span> R</span></a>
+
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#home"><i class="fa-solid fa-house"></i> Home</a></li>
                 <li><a href="#about"><i class="fa-solid fa-user"></i> About</a></li>
                 <li><a href="#projects"><i class="fa-solid fa-code"></i> Projects</a></li>
                 <li><a href="#experience"><i class="fa-solid fa-briefcase"></i> Experience</a></li>
                 <li><a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a></li>
             </ul>
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
+
+
+            <button class="hamburger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+               <span></span>
+               <span></span>
+               <span></span>
+            </button>
+
         </nav>
     </header>
 
-    <!-- Home Section -->
+    <!-- HOME SECTION -->
     <section id="home" class="home-section">
 
-        <!-- Floating background blobs -->
         <div class="bg-blobs"></div>
 
         <div class="home-container">
 
-            <!-- Profile Content -->
             <div class="home-text">
 
-                <h3 class="intro">Hi, I'm</h3>
+                <p class="intro">HELLO, I'M</p>
+
                 <h1 class="name">RAHUL R</h1>
-                <h2 class="role">
-                    <span class="glow">Software Developer</span>
-                </h2>
-                <!-- Typing text -->
+
+                <h2 class="role">Software Developer</h2>
+
                 <p class="typing-text">
+                    I build solutions that
                     <span id="typing"></span>
                 </p>
+
+                <p class="home-description">
+                    Passionate about developing modern software applications,
+                    building intelligent systems, and solving real-world problems
+                    through technology.
+                </p>
+
                 <div class="home-buttons">
-                    <a href="#projects" class="btn">View Projects</a>
-                    <a href="#contact" class="btn secondary">Contact Me</a>
+
+                    <a href="#projects" class="btn">
+                        Explore Projects
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#contact" class="btn secondary">
+                        Get In Touch
+                    </a>
+
                 </div>
+
+                <div class="home-socials">
+
+                    <a href="https://github.com/RAHUL-527/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+
+                    <a href="https://in.linkedin.com/in/rahul-r-05540628a" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+
+                    <a href="mailto:rahulr.techdev@gmail.com" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+
+                </div>
+
             </div>
 
-            <!-- Profile Image-->
+            <!-- TRANSPARENT PROFILE IMAGE -->
             <div class="home-image-wrapper">
 
-                <div class="glass-frame">
-                    <img src="assets/images/profile-img.jpg" alt="RAHUL">
-                </div>
+                <img
+                    src="assets/images/profile-img.png"
+                    alt="Rahul R - Software Developer"
+                    class="profile-image"
+                >
 
             </div>
 
         </div>
+
     </section>
 
-    
-    <!-- About Section -->
+    <!-- ABOUT SECTION -->
     <section id="about" class="about-section">
-        <div class="about-container">
 
-            <!-- LEFT: About Text -->
-            <div class="about-text">
+        <div class="section-container">
+
+            <div class="section-heading">
+                <p class="section-subtitle">GET TO KNOW ME</p>
                 <h2>About Me</h2>
-                <p>
-                    I am a passionate software developer who loves building modern software applications with 
-                    clean, scalable code. I enjoy solving complex problems and creating interactive user experiences.
-                </p>
-                <p>
-                    My focus is on software development using modern technologies. 
-                    I aim to contribute to projects that make a real impact.
-                </p>
             </div>
 
-            <!-- RIGHT: Floating Skill Cloud -->
-            <div class="about-skills">
-                <div class="skill-card"><i class="devicon-python-plain colored"></i><span>Python</span></div>
-                <!-- <div class="skill-card"><i class="devicon-react-original colored"></i><span>React</span></div>
-                <div class="skill-card"><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
-                <div class="skill-card"><i class="devicon-nodejs-plain colored"></i><span>Node.js</span></div>
-                <div class="skill-card"><i class="devicon-tailwindcss-plain colored"></i><span>Tailwind</span></div>
-                <div class="skill-card"><i class="devicon-firebase-plain colored"></i><span>Firebase</span></div> -->
-                <div class="skill-card"><i class="devicon-html5-plain colored"></i><span>HTML5</span></div>
-                <div class="skill-card"><i class="devicon-css3-plain colored"></i><span>CSS3</span></div>
-                <div class="skill-card"><i class="devicon-php-plain colored"></i><span>PHP</span></div>
-                <div class="skill-card"><i class="devicon-mysql-plain colored"></i><span>MYSQL</span></div>
+            <div class="about-container">
+
+                <div class="about-text">
+
+                    <h3>
+                        Building Technology.
+                        <span>Creating Impact.</span>
+                    </h3>
+
+                    <p>
+                        I am a passionate software developer who loves building
+                        modern software applications with clean, scalable code.
+                        I enjoy solving complex problems and creating interactive
+                        user experiences.
+                    </p>
+
+                    <p>
+                        My focus is on software development using modern
+                        technologies. I aim to contribute to projects that
+                        make a real impact.
+                    </p>
+
+                </div>
+
+                <div class="about-skills">
+
+                    <div class="skill-card">
+                        <i class="devicon-python-plain colored"></i>
+                        <span>Python</span>
+                    </div>
+
+                    <div class="skill-card">
+                        <i class="devicon-html5-plain colored"></i>
+                        <span>HTML5</span>
+                    </div>
+
+                    <div class="skill-card">
+                        <i class="devicon-css3-plain colored"></i>
+                        <span>CSS3</span>
+                    </div>
+
+                    <div class="skill-card">
+                        <i class="devicon-php-plain colored"></i>
+                        <span>PHP</span>
+                    </div>
+
+                    <div class="skill-card">
+                        <i class="devicon-mysql-plain colored"></i>
+                        <span>MySQL</span>
+                    </div>
+
+                </div>
+
             </div>
 
         </div>
+
     </section>
 
-
+    <!-- PROJECTS SECTION -->
     <section id="projects" class="projects-section">
-    <h2>Projects</h2>
-    <div class="projects-container">
 
-        <div class="project-card">
-            <img src="assets/images/mgrtraders.png" alt="Project 1">
-            <h3>MGR Traders</h3>
-            <p>Official website for MGR Traders, providing an online presence and showcasing products and services.</p>
-            <div class="tech-stack">
-                <span>HTML5</span>
-                <span>CSS3</span>
-                <span>JavaScript</span>
-            </div>
-            <div class="project-buttons">
-                <a href="https://mgrtraders.in/" class="btn">Live</a>
-                <!-- <a href="#" class="btn secondary">GitHub</a> -->
-            </div>
-        </div>
+        <div class="section-container">
 
-        <div class="project-card">
-            <img src="assets/images/vcas.png" alt="Project 2">
-            <h3>Vidyasagar College of Arts and Science</h3>
-            <p>Website for Vidyasagar College of Arts and Science, offering information about academics, events, and campus resources.</p>
-            <div class="tech-stack">
-                <span>PHP</span>
-                <span>HTML5</span>
-                <span>CSS3</span>
-                <span>MySQL</span>
+            <div class="section-heading">
+                <p class="section-subtitle">MY RECENT WORK</p>
+                <h2>Projects</h2>
+                <p>Some of the projects I have developed.</p>
             </div>
-            <div class="project-buttons">
-                <a href="https://www.vidyasagarcollege.org" class="btn">Live</a>
-                <!-- <a href="#" class="btn secondary">GitHub</a> -->
-            </div>
-        </div>
 
-        <div class="project-card">
-            <img src="assets/images/annavasal.png" alt="Project 3">
-            <h3>Annavasal Hotel</h3>
-            <p>Website for Annavasal Hotel, showcasing menus, services, and online presence for customers.</p>
-            <div class="tech-stack">
-                <span>HTML5</span>
-                <span>CSS3</span>
-            </div>
-            <div class="project-buttons">
-                <a href="https://annavasalhotel.com" class="btn">Live</a>
-                <!-- <a href="#" class="btn secondary">GitHub</a> -->
-            </div>
-        </div>
+            <div class="projects-container">
 
-        <div class="project-card">
-            <img src="assets/images/lucifer.png" alt="Project 4">
-            <h3>Lucifer - An Intelligent AI Virtual Assistant</h3>
-            <p>Built an AI assistant for automation, scheduling, and user authentication.</p>
-            <div class="tech-stack">
-                <span>Python</span>
-            </div>
-            <div class="project-buttons">
-                <!-- <a href="#" class="btn">Live</a>
-                <a href="#" class="btn secondary">GitHub</a> -->
-            </div>
-        </div>
+                <!-- PROJECT 1 -->
+                <div class="project-card">
+                    <img src="assets/images/mgrtraders.png" alt="MGR Traders">
 
-        <div class="project-card">
-            <img src="assets/images/SAIIPACA.png" alt="Project 5">
-            <h3>Smart AI Interview Platform For Automated Candidate Assessment</h3>
-            <p>AI-powered interview platform that automates candidate assessment for efficient and unbiased hiring.</p>
-            <div class="tech-stack">
-                <span>Python</span>
-            </div>
-            <div class="project-buttons">
-                <!-- <a href="#" class="btn">Live</a>
-                <a href="#" class="btn secondary">GitHub</a> -->
-            </div>
-        </div>
+                    <div class="project-content">
+                        <h3>MGR Traders</h3>
+                        <p>
+                            Official website for MGR Traders, providing an
+                            online presence and showcasing products and services.
+                        </p>
 
-        <div class="project-card">
-            <img src="assets/images/IPS.png" alt="Project 6">
-            <h3>Robust Pet Animal Image Prediction System</h3>
-            <p>AI-based system that accurately predicts and classifies pet animal images.</p>
-            <div class="tech-stack">
-                <span>Python</span>
-            </div>
-            <div class="project-buttons">
-                <!-- <a href="#" class="btn">Live</a> -->
-                <a href="https://github.com/RAHUL-527/Robust-Pet-Animal-Image-Prediction-System" class="btn secondary">GitHub</a>
-            </div>
-        </div>
+                        <div class="tech-stack">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
 
-        <div class="project-card">
-            <img src="assets/images/jarvis.png" alt="Project 7">
-            <h3>Jarvis – The Campus Buddy</h3>
-            <p>Built an AI chatbot to assist students and handle common campus queries.</p>
-            <div class="tech-stack">
-                <span>Python</span>
-            </div>
-            <div class="project-buttons">
-                <!-- <a href="#" class="btn">Live</a>
-                <a href="#" class="btn secondary">GitHub</a> -->
-            </div>
-        </div>
-
-        <div class="project-card">
-            <img src="assets/images/Drowsiness.png" alt="Project 8">
-            <h3>Drowsiness and Gaze Detection System</h3>
-            <p>Created a system to detect driver drowsiness and monitor gaze for safety.</p>
-            <div class="tech-stack">
-                <span>Python</span>
-            </div>
-            <div class="project-buttons">
-                <!-- <a href="#" class="btn">Live</a> -->
-                <a href="https://github.com/RAHUL-527/Drowsiness-Gaze-Detection-System" class="btn secondary">GitHub</a>
-            </div>
-        </div>
-
-        <div class="project-card">
-            <img src="assets/images/segcryptx.png" alt="Project 9">
-            <h3>SegcryptX</h3>
-            <p>Developed a tool for secure data encryption and decryption.</p>
-            <div class="tech-stack">
-                <span>Python</span>
-            </div>
-            <div class="project-buttons">
-                <!-- <a href="#" class="btn">Live</a>
-                <a href="#" class="btn secondary">GitHub</a> -->
-            </div>
-        </div>
-
-        <div class="project-card">
-            <img src="assets/images/cursor.png" alt="Project 10">
-            <h3>Robust Cursor Interface Based on Hand Gestures</h3>
-            <p>Developed a system to control the computer cursor using hand gestures.</p>
-            <div class="tech-stack">
-                <span>Python</span>
-            </div>
-            <div class="project-buttons">
-                <!-- <a href="#" class="btn">Live</a> -->
-                <a href="https://github.com/RAHUL-527/Robust-Cursor-Interface-based-on-Hand-Gesture" class="btn secondary">GitHub</a>
-            </div>
-        </div>
-
-    </div>
-</section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="experience-section">
-        <h2>Experience</h2>
-        <div class="timeline">
-            <!-- Timeline Item Example -->
-            <div class="timeline-item">
-                <div class="timeline-date">Jun 2025 - Mar 2026</div>
-                <div class="timeline-content">
-                    <h3>Technology Trainer | R2C Technologies</h3>
-                    <p>Conducting training sessions on programming and robotic fundamentals and assisting students in coding and robotic projects.</p>
+                        <div class="project-buttons">
+                            <a href="https://mgrtraders.in/" target="_blank"
+                               rel="noopener noreferrer" class="btn">
+                                Live Website
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
                 </div>
-            </div>
-            <div class="timeline-item">
-                <div class="timeline-date">Jan 2025 - May 2025</div>
-                <div class="timeline-content">
-                    <h3>Intern Trainee | R2C Technologies</h3>
-                    <p>Supported live projects, assisted in debugging, and contributed to internal tool development.</p>
+
+                <!-- PROJECT 2 -->
+                <div class="project-card">
+                    <img src="assets/images/vcas.png" alt="Vidyasagar College">
+
+                    <div class="project-content">
+                        <h3>Vidyasagar College of Arts and Science</h3>
+                        <p>
+                            Website for Vidyasagar College of Arts and Science,
+                            offering information about academics, events,
+                            and campus resources.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>PHP</span>
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>MySQL</span>
+                        </div>
+
+                        <div class="project-buttons">
+                            <a href="https://www.vidyasagarcollege.org"
+                               target="_blank" rel="noopener noreferrer"
+                               class="btn">
+                                Live Website
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
                 </div>
-            </div>
-            <div class="timeline-item">
-                <div class="timeline-date">Nov 2024 - Dec 2025</div>
-                <div class="timeline-content">
-                    <h3>Student Intern | R2C Technologies</h3>
-                    <p>Gained exposure to software development life cycle and hands-on coding practices.</p>
+
+                <!-- PROJECT 3 -->
+                <div class="project-card">
+                    <img src="assets/images/annavasal.png" alt="Annavasal Hotel">
+
+                    <div class="project-content">
+                        <h3>Annavasal Hotel</h3>
+                        <p>
+                            Website for Annavasal Hotel, showcasing menus,
+                            services, and online presence for customers.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                        </div>
+
+                        <div class="project-buttons">
+                            <a href="https://annavasalhotel.com"
+                               target="_blank" rel="noopener noreferrer"
+                               class="btn">
+                                Live Website
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
                 </div>
+
+                <!-- PROJECT 4 -->
+                <div class="project-card">
+                    <img src="assets/images/lucifer.png" alt="Lucifer AI Assistant">
+
+                    <div class="project-content">
+                        <h3>Lucifer - An Intelligent AI Virtual Assistant</h3>
+                        <p>
+                            Built an AI assistant for automation, scheduling,
+                            and user authentication.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>Python</span>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="project-card">
+                    <img src="assets/images/SAIIPACA.png"
+                         alt="Smart AI Interview Platform">
+
+                    <div class="project-content">
+                        <h3>Smart AI Interview Platform</h3>
+                        <p>
+                            AI-powered interview platform that automates
+                            candidate assessment for efficient and unbiased hiring.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>Python</span>
+                        </div>
+
+                        <div class="project-buttons">
+                            <a href="https://github.com/RAHUL-527/Smart-AI-Interview-Platform"
+                               target="_blank" rel="noopener noreferrer"
+                               class="btn secondary">
+                                GitHub <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+                
+                <div class="project-card">
+                    <img src="assets/images/IPS.png"
+                         alt="Pet Animal Prediction System">
+
+                    <div class="project-content">
+                        <h3>Robust Pet Animal Image Prediction System</h3>
+                        <p>
+                            AI-based system that accurately predicts and
+                            classifies pet animal images.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>Python</span>
+                        </div>
+
+                        <div class="project-buttons">
+                            <a href="https://github.com/RAHUL-527/Robust-Pet-Animal-Image-Prediction-System"
+                               target="_blank" rel="noopener noreferrer"
+                               class="btn secondary">
+                                GitHub <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="project-card">
+                    <img src="assets/images/jarvis.png"
+                         alt="Jarvis Campus Buddy">
+
+                    <div class="project-content">
+                        <h3>Jarvis – The Campus Buddy</h3>
+                        <p>
+                            Built an AI chatbot to assist students and
+                            handle common campus queries.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>Python</span>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="project-card">
+                    <img src="assets/images/drowsiness.png"
+                         alt="Drowsiness Detection">
+
+                    <div class="project-content">
+                        <h3>Drowsiness and Gaze Detection System</h3>
+                        <p>
+                            Created a system to detect driver drowsiness
+                            and monitor gaze for safety.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>Python</span>
+                        </div>
+
+                        <div class="project-buttons">
+                            <a href="https://github.com/RAHUL-527/Drowsiness-Gaze-Detection-System"
+                               target="_blank" rel="noopener noreferrer"
+                               class="btn secondary">
+                                GitHub <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="project-card">
+                    <img src="assets/images/segcryptx.png" alt="SegcryptX">
+
+                    <div class="project-content">
+                        <h3>SegcryptX</h3>
+                        <p>
+                            Developed a tool for secure data encryption
+                            and decryption.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>Python</span>
+                        </div>
+
+                        <div class="project-buttons">
+                            <a href="https://github.com/RAHUL-527/SEGCRYPTX"
+                               target="_blank" rel="noopener noreferrer"
+                               class="btn secondary">
+                                GitHub <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+                
+                <div class="project-card">
+                    <img src="assets/images/cursor.png"
+                         alt="Hand Gesture Cursor Interface">
+
+                    <div class="project-content">
+                        <h3>Robust Cursor Interface Based on Hand Gestures</h3>
+                        <p>
+                            Developed a system to control the computer
+                            cursor using hand gestures.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>Python</span>
+                        </div>
+
+                        <div class="project-buttons">
+                            <a href="https://github.com/RAHUL-527/Robust-Cursor-Interface-based-on-Hand-Gesture"
+                               target="_blank" rel="noopener noreferrer"
+                               class="btn secondary">
+                                GitHub <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="assets/images/guess-master.png"
+                         alt="Guess Master - Number Guessing Game">
+
+                    <div class="project-content">
+                        <h3>Guess Master - Number Guessing Game</h3>
+                        <p>
+                            Developed a number guessing game with 3 levels, Scoreboard, etc.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>Python</span>
+                        </div>
+
+                        <div class="project-buttons">
+                            <a href="https://github.com/RAHUL-527/Guess-Master-Number-Guessing-Game"
+                               target="_blank" rel="noopener noreferrer"
+                               class="btn secondary">
+                                GitHub <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="assets/images/line-following-robot.png"
+                         alt="Intelligent Line Following Robot">
+
+                    <div class="project-content">
+                        <h3>Intelligent Line Following Robot</h3>
+                        <p>
+                            Developed an autonomous robot
+                            which follows the line.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>Arduino C/C++</span>
+                        </div>
+
+                        <div class="project-buttons">
+                            <a href="https://github.com/RAHUL-527/Intelligent-Line-Following-Robot"
+                               target="_blank" rel="noopener noreferrer"
+                               class="btn secondary">
+                                GitHub <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="assets/images/obstacle-robot.png"
+                         alt="Smart Obstacle Avoidance Robot">
+
+                    <div class="project-content">
+                        <h3>Smart Obstacle Avoidance Robot</h3>
+                        <p>
+                            Developed an autonomous robot
+                            which avoid the obstacles and find a pathway to move.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>Arduino C/C++</span>
+                        </div>
+                        
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="assets/images/hygiene-sys.png"
+                         alt="IoT based Smart Hygiene System">
+
+                    <div class="project-content">
+                        <h3>IoT based Smart Hygiene System</h3>
+                        <p>
+                            Developed an Iot based Hygiene System
+                            for Public Washroom.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>Arduino C/C++</span>
+                        </div>
+
+                    
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="assets/images/smart-irrigation.png"
+                         alt="Smart Irrigation System for Sustainable Agriculture">
+
+                    <div class="project-content">
+                        <h3>Smart Irrigation System for Sustainable Agriculture</h3>
+                        <p>
+                            Developed a Smart irrigation system for agricultural field.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>Arduino C/C++</span>
+                        </div>
+
+                        <div class="project-buttons">
+                            <a href="https://github.com/RAHUL-527/Smart-Irrigation-System-for-Sustainable-Agriculture"
+                               target="_blank" rel="noopener noreferrer"
+                               class="btn secondary">
+                                GitHub <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="assets/images/smart-stick.png"
+                         alt="Smart-Assistive-Walking-Stick-for-Visually-Impaired-People">
+
+                    <div class="project-content">
+                        <h3>Smart-Assistive-Walking-Stick-for-Visually-Impaired-People</h3>
+                        <p>
+                            Developed a Smart Stick for Visually impaired people
+                            to Avoidance injuries caused due to the obstacles.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>Arduino C/C++</span>
+                        </div>
+
+                        <div class="project-buttons">
+                            <a href="https://github.com/RAHUL-527/Smart-Assistive-Walking-Stick-for-Visually-Impaired-People"
+                               target="_blank" rel="noopener noreferrer"
+                               class="btn secondary">
+                                GitHub <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    
+                    </div>
+                </div>
+                
+
             </div>
         </div>
+
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact-section">
-    <h2>Contact Me</h2>
-    <div class="contact-container">
-        <!-- Contact Form -->
-        <form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
-            <input type="hidden" name="access_key" value="11baf8e1-e9ca-4384-a80e-5a00205f481b">
-            <input type="text" name="name" placeholder="Your Name" required>
-            <input type="email" name="email" placeholder="Your Email" required>
-            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
-            <input type="checkbox" name="botcheck" style="display:none;">
-            <button type="submit" class="btn">Send Message</button>
-            <p id="result"></p>
-        </form>
 
-        <!-- Contact Info -->
-        <div class="contact-info">
-            <p><i class="fas fa-envelope"></i> rahulr.techdev@gmail.com</p>
-            <p><i class="fas fa-phone"></i> +91 8903728716</p>
-            <div class="social-links">
-                <!-- WhatsApp -->
-                <a href="https://wa.me/+918903728716" target="_blank" title="Chat on WhatsApp">
-                    <i class="fab fa-whatsapp"></i>
-                </a>
-                <!-- Email -->
-                <a href="mailto:rahulr.techdev@gmail.com" target="_blank" title="Send Email">
-                    <i class="fas fa-envelope"></i>
-                </a>
-                <!-- LinkedIn -->
-                <a href="https://in.linkedin.com/in/rahul-r-05540628a" target="_blank" title="LinkedIn">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-                <!-- GitHub -->
-                <a href="https://github.com/RAHUL-527/" target="_blank" title="GitHub">
-                    <i class="fab fa-github"></i>
-                </a>
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience" class="experience-section">
+
+        <div class="section-container">
+
+            <div class="section-heading">
+                <p class="section-subtitle">MY PROFESSIONAL JOURNEY</p>
+                <h2>Experience</h2>
             </div>
-        </div>
-    </div>
-</section>
 
-    <!-- Footer -->
+            <div class="timeline">
+
+                <!-- EXPERIENCE 1 -->
+                <div class="timeline-item">
+
+                    <div class="timeline-date">
+                        Jun 2025 - Mar 2026
+                    </div>
+
+                    <div class="timeline-content">
+                        <h3>Technology Trainer</h3>
+                        <h4>R2C Technologies</h4>
+
+                        <p>
+                            Conducting training sessions on programming
+                            and robotic fundamentals and assisting students
+                            in coding and robotic projects.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- EXPERIENCE 2 -->
+                <div class="timeline-item">
+
+                    <div class="timeline-date">
+                        Jan 2025 - May 2025
+                    </div>
+
+                    <div class="timeline-content">
+                        <h3>Intern Trainee</h3>
+                        <h4>R2C Technologies</h4>
+
+                        <p>
+                            Supported live projects, assisted in debugging,
+                            and contributed to internal tool development.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- EXPERIENCE 3 -->
+                <div class="timeline-item">
+
+                    <div class="timeline-date">
+                        Nov 2024 - Dec 2025
+                    </div>
+
+                    <div class="timeline-content">
+                        <h3>Student Intern</h3>
+                        <h4>R2C Technologies</h4>
+
+                        <p>
+                            Gained exposure to software development life
+                            cycle and hands-on coding practices.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact-section">
+
+        <div class="section-container">
+
+            <div class="section-heading">
+                <p class="section-subtitle">LET'S CONNECT</p>
+                <h2>Contact Me</h2>
+                <p>Have a project or opportunity? Let's talk.</p>
+            </div>
+
+            <div class="contact-container">
+
+                <!-- CONTACT FORM -->
+                <form action="https://api.web3forms.com/submit"
+                      method="POST" class="contact-form">
+
+                    <input type="hidden" name="access_key"
+                           value="11baf8e1-e9ca-4384-a80e-5a00205f481b">
+
+                    <input type="text" name="name"
+                           placeholder="Your Name" required>
+
+                    <input type="email" name="email"
+                           placeholder="Your Email" required>
+
+                    <textarea name="message" rows="5"
+                              placeholder="Your Message" required></textarea>
+
+                    <input type="checkbox" name="botcheck"
+                           style="display:none;">
+
+                    <button type="submit" class="btn">
+                        Send Message
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+
+                    <p id="result"></p>
+
+                </form>
+
+                <!-- CONTACT INFORMATION -->
+                <div class="contact-info">
+
+                    <h3>Contact Information</h3>
+
+                    <p>
+                        <i class="fas fa-envelope"></i>
+                        rahulr.techdev@gmail.com
+                    </p>
+
+                    <p>
+                        <i class="fas fa-phone"></i>
+                        +91 8903728716
+                    </p>
+
+                    <!-- SOCIAL LINKS -->
+                    <div class="social-links">
+
+                        <a href="https://wa.me/+918903728716"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+
+                        <a href="mailto:rahulr.techdev@gmail.com"
+                           title="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+
+                        <a href="https://in.linkedin.com/in/rahul-r-05540628a"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           title="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+
+                        <a href="https://github.com/RAHUL-527/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
     <footer>
-        <p>&copy; 2026. All Rights Reserved.</p>
+
+        <p>&copy; 2026 RAHUL R. All Rights Reserved.</p>
+
+        <a href="#home" class="back-to-top"
+           aria-label="Back to top">
+            <i class="fa-solid fa-arrow-up"></i>
+        </a>
+
     </footer>
 
-    <!-- Link JS -->
+
+    <!-- JAVASCRIPT -->
     <script src="./js/main.js"></script>
     <script src="./js/animations.js"></script>
+
 </body>
 </html>
